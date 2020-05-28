@@ -1,1 +1,1 @@
-Welcome to the spring-bulletinboard wiki!
+스프링 게시판 위키
