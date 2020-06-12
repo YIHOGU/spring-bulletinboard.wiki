@@ -30,4 +30,5 @@ public interface Pageable {
 에러1
 Inconvertible types; cannot cast 'java.lang.Object' to 'LinkedHashMap.Entry'  
 해시맵형태로 제공되는 데이터로 인해 에러 발생  
+디버그에서 값이 모델에 저장되는 것은 확인 가능
 ![paging](https://user-images.githubusercontent.com/45706618/84478505-5fdf5880-accc-11ea-8cd8-c8a0a1e75887.JPG)
