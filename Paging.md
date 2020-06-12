@@ -25,5 +25,5 @@ public interface Pageable {
 	Pageable previousOrFirst();
 	Pageable first();
 	boolean hasPrevious();
-}
-  ㅇ
+}  
+ㅇ
