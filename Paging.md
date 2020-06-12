@@ -2,28 +2,31 @@
 
 2. JPA
 
-Pageable.java
-public interface Pageable {
-	static Pageable unpaged() {
-		return Unpaged.INSTANCE;
-	}
-	default boolean isPaged() {
-		return true;
-	}
-	default boolean isUnpaged() {
-		return !isPaged();
-	}
-	int getPageNumber();
-	int getPageSize();
-	long getOffset();
-	Sort getSort();
-	default Sort getSortOr(Sort sort) {
-		Assert.notNull(sort, "Fallback Sort must not be null!");
-		return getSort().isSorted() ? getSort() : sort;
-	}
-	Pageable next();
-	Pageable previousOrFirst();
-	Pageable first();
-	boolean hasPrevious();
+Pageable.java 파일  
+public interface Pageable {  
+	static Pageable unpaged() {  
+		return Unpaged.INSTANCE;  
+	}  
+	default boolean isPaged() {  
+		return true;  
+	}  
+	default boolean isUnpaged() {  
+		return !isPaged();  
+	}  
+	int getPageNumber();  
+	int getPageSize();  
+	long getOffset();  
+	Sort getSort();  
+	default Sort getSortOr(Sort sort) {  
+		Assert.notNull(sort, "Fallback Sort must not be null!");  
+		return getSort().isSorted() ? getSort() : sort;  
+	}  
+	Pageable next();  
+	Pageable previousOrFirst();  
+	Pageable first();  
+	boolean hasPrevious();  
 }  
-ㅇ
+  
+에러1
+Inconvertible types; cannot cast 'java.lang.Object' to 'LinkedHashMap.Entry'  
+해시맵형태로 제공되는 데이터로 인해 에러 발생  
