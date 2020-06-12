@@ -26,3 +26,4 @@ public interface Pageable {
 	Pageable first();
 	boolean hasPrevious();
 }
+  ㅇ
