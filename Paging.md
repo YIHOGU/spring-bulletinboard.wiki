@@ -27,7 +27,7 @@ public interface Pageable {
 	boolean hasPrevious();  
 }  
   
-에러1
+에러1  
 Inconvertible types; cannot cast 'java.lang.Object' to 'LinkedHashMap.Entry'  
 해시맵형태로 제공되는 데이터로 인해 에러 발생  
 디버그에서 값이 모델에 저장되는 것은 확인 가능
