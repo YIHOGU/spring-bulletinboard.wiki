@@ -1,7 +1,6 @@
 # MAIN  
 # 기타 오류
-1. [Title][link]
-[link]: https://github.com/YIHOGU/spring-bulletinboard/wiki/%ED%95%9C%EA%B8%80-%EA%B9%A8%EC%A7%90-%EB%AC%B8%EC%A0%9C "한글 깨짐 문제"
+1. 한글 깨짐 문제
 # WEEK1  
 1. MVC 구조의 이해  
 2. ERD 설계  
