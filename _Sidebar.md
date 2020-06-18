@@ -10,5 +10,5 @@
 1. Model, ModelMap, ModelAndView  
 2. 게시판 페이징 처리  
 # WEEK5
-1. JPA Mapping 관계
+1. [JPA Mapping 관계](https://github.com/YIHOGU/spring-bulletinboard/wiki/JPA-Mapping)
 2. 게시판 등록/수정/삭제
