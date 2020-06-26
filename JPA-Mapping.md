@@ -38,8 +38,6 @@ CascadeType.ALL - 모든 Cascade 적용함
 User [1 : N] Board  
 User [1 : N] Reply  
 Board [1 : N] Reply  
-@ManyToOne과 @OneToMany 사용  
-mappedBy속성을 ERD 화살표대로 설계  
 게시글을 읽을 경우 댓글도 함께 표시되어야 함 (Eager 타입)  
 User가 삭제될 때, Board와 Reply도 함께 삭제되어야 함 [실제로 삭제가 아닌 비활성화 플래그 사용] (REMOVE 타입)  
 Board가 삭제될 때,Reply도 함께 삭제되어야 함 [ " ] (REMOVE 타입)    
