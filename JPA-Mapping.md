@@ -33,11 +33,11 @@ CascadeType.ALL - 모든 Cascade 적용함
 
 ## 현재 프로젝트 User, Board, Reply 관점에서 매핑 관계
 디테일한 속성은 생략 후 표현  
-![image](https://user-images.githubusercontent.com/45706618/84982403-9d7f2e00-b171-11ea-9e03-95f79a7d83c9.png)
+![image](https://user-images.githubusercontent.com/45706618/85842558-d905a200-b7da-11ea-8195-db42578a204c.png)  
 
 User [1 : N] Board  
 User [1 : N] Reply  
 Board [1 : N] Reply  
 게시글을 읽을 경우 댓글도 함께 표시되어야 함 (Eager 타입)  
-User가 삭제될 때, Board와 Reply도 함께 삭제되어야 함 [실제로 삭제가 아닌 비활성화 플래그 사용] (REMOVE 타입)  
-Board가 삭제될 때,Reply도 함께 삭제되어야 함 [ " ] (REMOVE 타입)    
+User가 삭제될 때, Board와 Reply도 함께 삭제되어야 함 [실제로 삭제가 아닌 비활성화 플래그 사용]  
+Board가 삭제될 때,Reply도 함께 삭제되어야 함 [ " ]  
