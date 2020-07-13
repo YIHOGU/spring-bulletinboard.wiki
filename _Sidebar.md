@@ -1,12 +1,12 @@
 # MAIN  
 0. [HOME](https://github.com/YIHOGU/spring-bulletinboard/wiki)  
-00. Git 활용 방법
 ## 학습 내용
-1. MVC 구조의 이해  
-2. ERD 설계  
-3. Model, ModelMap, ModelAndView  
-4. [JPA Mapping 관계](https://github.com/YIHOGU/spring-bulletinboard/wiki/JPA-Mapping)  
-5. JPA 지연 로딩
+1. Git 활용 방법
+2. MVC 구조의 이해  
+3. ERD 설계  
+4. Model, ModelMap, ModelAndView  
+5. [JPA Mapping 관계](https://github.com/YIHOGU/spring-bulletinboard/wiki/JPA-Mapping)  
+6. JPA 지연 로딩
 ## 개발 내용
 1. 게시판 조회  
 2. 게시판 페이징 처리  
