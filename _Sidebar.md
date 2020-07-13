@@ -1,4 +1,5 @@
 # MAIN  
+0. HOME
 # 기타 오류
 1. [한글 깨짐 문제](https://github.com/YIHOGU/spring-bulletinboard/wiki/%ED%95%9C%EA%B8%80-%EA%B9%A8%EC%A7%90-%EB%AC%B8%EC%A0%9C)
 2. MySQL 접속 문제
