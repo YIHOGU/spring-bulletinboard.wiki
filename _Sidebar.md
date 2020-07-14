@@ -2,7 +2,7 @@
 0. [HOME](https://github.com/YIHOGU/spring-bulletinboard/wiki)  
 ## 학습 내용
 1. Git 활용 방법
-2. MVC 구조의 이해  
+2. [MVC 구조의 이해](https://github.com/YIHOGU/spring-bulletinboard/wiki/MVC)  
 3. ERD 설계  
 4. Model, ModelMap, ModelAndView  
 5. [JPA Mapping 관계](https://github.com/YIHOGU/spring-bulletinboard/wiki/JPA-Mapping)  
