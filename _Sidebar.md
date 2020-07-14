@@ -8,7 +8,7 @@
 5. [JPA Mapping 관계](https://github.com/YIHOGU/spring-bulletinboard/wiki/JPA-Mapping)  
 6. JPA 지연 로딩
 ## 개발 내용
-1. 게시판 조회  
+1. [게시판 조회](https://github.com/YIHOGU/spring-bulletinboard/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%A1%B0%ED%9A%8C)  
 2. 게시판 페이징 처리  
 3. 게시판 등록/수정/삭제  
 4. 댓글 등록/수정/삭제  
