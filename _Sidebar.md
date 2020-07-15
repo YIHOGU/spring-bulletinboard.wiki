@@ -4,7 +4,7 @@
 1. Git 활용 방법
 2. [MVC 구조의 이해](https://github.com/YIHOGU/spring-bulletinboard/wiki/MVC)  
 3. ERD 설계  
-4. Model, ModelMap, ModelAndView  
+4. [Model, ModelMap, ModelAndView](https://github.com/YIHOGU/spring-bulletinboard/wiki/Model)  
 5. [JPA Mapping 관계](https://github.com/YIHOGU/spring-bulletinboard/wiki/JPA-Mapping)  
 6. JPA 지연 로딩
 ## 개발 내용
