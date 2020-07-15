@@ -6,7 +6,7 @@
 3. [ERD 설계](https://github.com/YIHOGU/spring-bulletinboard/wiki/ERD)    
 4. [Model, ModelMap, ModelAndView](https://github.com/YIHOGU/spring-bulletinboard/wiki/Model)  
 5. [JPA Mapping 관계](https://github.com/YIHOGU/spring-bulletinboard/wiki/JPA-Mapping)  
-6. JPA 지연 로딩
+6. [JPA 지연 로딩](https://github.com/YIHOGU/spring-bulletinboard/wiki/%EC%A7%80%EC%97%B0%EB%A1%9C%EB%94%A9)
 ## 개발 내용
 1. [게시판 조회/등록](https://github.com/YIHOGU/spring-bulletinboard/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%A1%B0%ED%9A%8C)  
 2. [게시판 페이징 처리](https://github.com/YIHOGU/spring-bulletinboard/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%ED%8E%98%EC%9D%B4%EC%A7%95-%EC%B2%98%EB%A6%AC)  
