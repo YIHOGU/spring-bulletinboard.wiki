@@ -23,16 +23,16 @@
 
 # 적용 화면 (임시 버전)
 
-`메인화면`  
+### 메인화면
 ![image](https://user-images.githubusercontent.com/45706618/87510326-56bc1f80-c6ae-11ea-9d6d-fdb30cfbca32.png)  
 
-`게시글 조회 화면`  
+### 게시글 조회 화면
 ![image](https://user-images.githubusercontent.com/45706618/87510392-75bab180-c6ae-11ea-9a0d-6b76d24a8ea1.png)  
 
-`회원가입 화면`  
+### 회원가입 화면
 ![image](https://user-images.githubusercontent.com/45706618/87510459-98e56100-c6ae-11ea-82a9-3be26a93ebe2.png)  
 
-`게시글 작성 화면`  
+### 게시글 작성 화면
 ![image](https://user-images.githubusercontent.com/45706618/87510534-b9152000-c6ae-11ea-8b3d-348a956ca177.png)  
 
 ***
