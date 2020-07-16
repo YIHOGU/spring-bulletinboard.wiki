@@ -1,5 +1,7 @@
 # MAIN  
-0. [HOME](https://github.com/YIHOGU/spring-bulletinboard/wiki)  
+1. [HOME](https://github.com/YIHOGU/spring-bulletinboard/wiki)  
+2. [설정](https://github.com/YIHOGU/spring-bulletinboard/blob/master/README.md)  
+3. [요구사항](https://github.com/YIHOGU/spring-bulletinboard/blob/master/docs/requirement.md)  
 ## 학습 내용
 1. Git 활용 방법
 2. [MVC 구조의 이해](https://github.com/YIHOGU/spring-bulletinboard/wiki/MVC)  
